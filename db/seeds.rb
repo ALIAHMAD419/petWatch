@@ -7,3 +7,7 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+
+
+Pet.create!(name: "Bella", breed: "Labrador", age: 2)
+Pet.create!(name: "Max", breed: "Bulldog", age: 5)
